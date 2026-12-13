@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/core/constraint_verifier.py
+# hypothesis_version: 6.173.2
+
+['"', "'", ')\\b', ',', '-', '\\b(', '\\s+', 'ad_id', 'any number', 'applied', 'at most one', 'campaign', 'changed_element', 'conditional_test', 'count', 'creative_requirement', 'delivery_id', 'denominator', 'effective_on', 'eight', 'eleven', 'five', 'four', 'held_fixed', 'inactive', 'max_spend_usd', 'min_outcomes', 'net_value', 'nine', 'numerator', 'one', 'projected_options', 'quality_floor', 'reason', 'redundant', 'reference_evidence', 'rejected', 'scope_id', 'seven', 'shared_cap', 'six', 'source_precedence', 'spend_usd', 'ten', 'three', 'twelve', 'two', 'value_terms', 'whole_block', 'worst_case_rate', 'zero', '|', '–', '—', '‘', '’', '“', '”']

@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/core/comparisons.py
+# hypothesis_version: 6.173.2
+
+['(?<=[.”])\\s+', ', ', 'CTA', 'OS', '\\bCTA\\b', 'ad_ids', 'age band', 'age_band', 'arm_id', 'audience', 'body_copy', 'channel', 'client', 'comparable', 'copy', 'country', 'dates', 'delivery dates', 'delivery_id', 'delivery_ids', 'destination', 'device', 'isolated', 'language', 'market', 'measurement', 'media', 'media asset', 'not_isolated', 'opening line', 'os', 'peer', 'pending', 'placement', 'platform', 'pooled', 'primary', 'qualifying_outcomes', 'reasons', 'region', 'secondary', 'side', 'source_id', 'spend', 'spend per arm', 'spend_usd', 'text only', '“[^”]*”']

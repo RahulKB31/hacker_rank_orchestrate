@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/evaluation/served.py
+# hypothesis_version: 6.173.2
+
+['-', '- none', '; ', 'agent', 'cached', 'calls', 'case_id', 'chain_position', 'error', 'extraction', 'fallback_cases', 'journal', 'judge', 'model', 'overflow_reason', 'provider', 'role', 'served_by', 'usage.jsonl', 'utf-8', 'vlm', '| --- | --- | ---: |']

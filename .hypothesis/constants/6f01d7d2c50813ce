@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/agent/renderer.py
+# hypothesis_version: 6.173.2
+
+[1e-09, 1000, ',', '\\b[a-z][a-z-]*_\\d+\\b', '\\d', '\\d[\\d,]*(?:\\.\\d+)?', '_', 'allocated', 'as_of', 'budget', 'client', 'estimated_cost_usd', 'expected_result_on', 'limit', 'objective', 'price_per_arm_usd', 'secondary', 'shortfall_usd', 'test.available', 'test.cost', 'test.per_arm', 'test.result_on', 'test.shortfall', 'unallocated']

@@ -1,0 +1,17 @@
+# Submission artifacts and logs stay out of version control (AGENTS.md)
+log.txt
+output.csv
+code.zip
+chat_transcript.zip
+agent-trace/
+agent-trace.zip
+submission-stage/
+
+# Local environment
+.env
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+code/cache/llm/
+code/runs/

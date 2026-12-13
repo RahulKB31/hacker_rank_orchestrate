@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/data_pipeline/warehouse.py
+# hypothesis_version: 6.173.2
+
+['*.md', 'ab_tests', 'ab_tests.sqlite', 'ad_copy', 'ad_id', 'ad_limits', 'ad_limits.sqlite', 'ad_source', 'ads', 'ads.sqlite', 'age_band', 'as_of', 'audience', 'brand', 'budget_usd', 'campaign_briefs', 'campaign_id', 'case_id', 'case_scopes', 'case_scopes.sqlite', 'channel', 'country', 'cta', 'decision_deadline', 'delivery_id', 'delivery_report', 'device', 'eligible', 'file::memory:', 'incentive_cost_usd', 'language', 'max_spend_usd', 'media_path', 'objective', 'os', 'outcome_reports', 'outcome_value_usd', 'platform', 'question', 'region', 'sample_output.csv', 'scope_id', 'secondary_limit_pct', 'secondary_metric', 'secondary_operator', 'secondary_reports', 'success_event', 'utf-8', 'v_ads_media', 'v_client_scopes', 'v_deliveries']

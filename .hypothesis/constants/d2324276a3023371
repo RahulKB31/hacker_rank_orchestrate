@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/agent/manifest.py
+# hypothesis_version: 6.173.2
+
+['.', '[[as_of]]', '[[budget]]', '[[limit]]', '[[unallocated]]', 'ad_id', 'ad_variant_id', 'ads', 'as_of', 'audience', 'budget', 'campaign', 'campaign_brief', 'client_pairs', 'comparisons', 'cost_test', 'creative', 'cta', 'delivery_ids', 'eligible', 'engine_plan', 'fate', 'flags', 'get_brief', 'kind', 'label', 'language', 'ledger', 'limit', 'media', 'objective', 'options', 'pair', 'peer_ads', 'placement', 'reason', 'rejected_constraints', 'request', 'scope_id', 'scopes', 'secondary_metric', 'secondary_operator', 'source', 'span', 'success_event', 'test_pricing_given', 'unallocated', 'verified_constraints', 'video_segments']

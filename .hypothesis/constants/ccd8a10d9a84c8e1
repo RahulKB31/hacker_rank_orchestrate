@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/core/comparisons.py
+# hypothesis_version: 6.173.2
+
+['CTA', 'OS', 'ad_copy', 'ad_ids', 'age band', 'age_band', 'arm_id', 'audience', 'channel', 'client', 'comparable', 'confounded', 'copy', 'country', 'cta', 'delivery dates', 'delivery_id', 'delivery_ids', 'device', 'isolated', 'language', 'market', 'measurement', 'media asset', 'media_paths', 'not_comparable', 'os', 'peer', 'pending', 'placement', 'platform', 'pooled', 'primary', 'qualifying_outcomes', 'reasons', 'region', 'secondary', 'side', 'source_id', 'spend per arm', 'spend_differs', 'spend_usd']

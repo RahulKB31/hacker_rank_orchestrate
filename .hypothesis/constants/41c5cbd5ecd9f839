@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/runner/pipeline.py
+# hypothesis_version: 6.173.2
+
+['adhoc-replay', 'allocations', 'applied', 'as_of', 'cache_files', 'case_id', 'constraints', 'data', 'error', 'extract', 'extract-constrained', 'extract_missing', 'extraction', 'extraction_replay', 'failures', 'json', 'ledger', 'mode', 'narrative', 'nvidia', 'ok', 'options', 'pricing', 'rejected', 'served_by', 'solve', 'source', 'start', 'step', 'tags', 'template', 'unallocated_usd', 'untagged', 'validate']

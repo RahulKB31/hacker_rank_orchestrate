@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/serialization/csv_writer.py
+# hypothesis_version: 6.173.2
+
+[',', '.tmp', ':', 'allocations_json', 'comparisons_json', 'evidence_refs_json', 'output.csv', 'utf-8']

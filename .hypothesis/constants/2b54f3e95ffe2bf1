@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/models/client.py
+# hypothesis_version: 6.173.2
+
+[0.01, 0.1, 0.125, 0.2, 0.5, 2.0, 2.5, 4.0, 5.0, 10.0, 20.0, 1000000.0, 300, ',', ':', 'a', 'adhoc', 'anthropic', 'cache_control', 'cached', 'cached_calls', 'calls', 'case_id', 'cases', 'claude-haiku-5-5', 'claude-opus-5-5', 'claude-sonnet-5-5', 'content', 'cost_usd', 'default', 'effort', 'end_turn', 'ephemeral', 'error', 'errors', 'format', 'input_tokens', 'json', 'json_schema', 'latency_s', 'max_tokens', 'messages', 'model', 'model refused', 'output_config', 'output_tokens', 'provider', 'purpose', 'refusal', 'role', 'run_id', 'schema', 'seconds', 'stop_reason', 'system', 'text', 'tool_use', 'tools', 'ts', 'type', 'usage', 'usage.jsonl', 'utf-8']

@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/core/compute.py
+# hypothesis_version: 6.173.2
+
+['.', '@', 'ad_id', 'by', 'clicks', 'confirmed', 'cost_per_outcome', 'count', 'cta_clicks', 'delivery_date', 'denominator', 'difference', 'group', 'group_best', 'impressions', 'interactions', 'm', 'max', 'max_spend_usd', 'min', 'numerator', 'outcomes', 'playbacks_at_end', 'playbacks_at_start', 'pooled', 'pooled_best', 'primary', 'product', 'rate_pct', 'ratio', 'rows', 'scope_id', 'secondary', 'simpson_warning', 'spend', 'spend_usd', 'sum', 'unavailable', 'video_starts']

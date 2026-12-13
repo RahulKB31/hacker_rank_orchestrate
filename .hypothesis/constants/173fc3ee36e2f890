@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/agent/assemble.py
+# hypothesis_version: 6.173.2
+
+[' versus ', '.', 'ad_variant_id', 'allocations_json', 'analyzed', 'arm_id', 'arm_results', 'arms', 'arms_meeting_limit', 'case_id', 'client', 'comparison_id', 'comparisons_json', 'confirmed', 'decision_rule', 'delivery_ids', 'denominator', 'detail', 'element', 'estimated_cost_usd', 'evidence_refs_json', 'expected_result_on', 'finding', 'fits_budget', 'fits_deadline', 'held_fixed', 'isolates_one_element', 'isolation_notes', 'numerator', 'outcome', 'pending', 'pending_arms', 'pooled', 'price_per_arm_usd', 'primary', 'proposed', 'proposed_change', 'qualifying_outcomes', 'rationale', 'reference', 'secondary', 'secondary_counts', 'shortfall_usd', 'source_id', 'spend_usd', 'status', 'template', 'varied']

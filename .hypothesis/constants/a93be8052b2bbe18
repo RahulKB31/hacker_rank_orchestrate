@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/config/settings.py
+# hypothesis_version: 6.173.2
+
+['"', '#', "'", ',', '.config', '.env', '0', '=', 'AGENT_MODE', 'ANTHROPIC_API_KEY', 'ANTHROPIC_AUTH_TOKEN', 'DATASET_DIR', 'GEMINI_API_KEY', 'GOOGLE_API_KEY', 'LLM_CACHE', 'LLM_PROVIDER', 'MAX_RUN_USD', 'OPENAI_API_KEY', '\\s+#', 'agent', 'anthropic', 'cache', 'claude-haiku-5-5', 'claude-opus-5-5', 'claude-sonnet-5-5', 'compact', 'dataset', 'export ', 'extraction', 'false', 'full', 'gemini', 'gemma-4-26b-a4b-it', 'gemma-4-31b-it', 'gpt-6-luna', 'gpt-6.1-terra', 'gpt-6.2-sol', 'gpt-6.3-astra', 'judge', 'llm', 'no', 'off', 'on', 'openai', 'reports', 'runs', 'utf-8', 'vlm']

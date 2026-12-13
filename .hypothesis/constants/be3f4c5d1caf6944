@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/core/stats.py
+# hypothesis_version: 6.173.2
+
+[1.0, 1.96, 100, 10000, '<', '<=', '>', '>=']

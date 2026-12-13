@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/core/validator.py
+# hypothesis_version: 6.173.2
+
+[100, '0', 'ad_variant_id', 'allocation', 'allocation_usd', 'allocations_json', 'analyzed', 'arms', 'campaign', 'caps', 'citations', 'client', 'comparison_id', 'comparisons_json', 'confirmed', 'creative', 'credit', 'decision_rule', 'detail', 'element', 'eligibility', 'estimated_cost_usd', 'evidence_refs_json', 'finding', 'fits_budget', 'fits_deadline', 'guardrail', 'held_fixed', 'isolates_one_element', 'limit', 'meets_limit', 'metrics', 'numbers', 'operator', 'partial_window', 'pending', 'primary', 'projected', 'projected_option', 'proposed', 'proposed_change', 'rationale', 'rationale is empty', 'reference', 'schema', 'scope', 'scope_id', 'secondary', 'source_id', 'status', 'tests', 'unavailable', 'value', 'varied', 'worst_case_pass']

@@ -1,0 +1,179 @@
+{
+  "source": "Google AI Studio rate-limit page (https://aistudio.google.com/rate-limit), numbers read by the user from the project's free-tier view on 2026-12-13. Google's docs page https://aistudio.google.com/docs/rate-limits publishes no free-tier rows for these models and says limits are per project, not guaranteed, and shown in AI Studio.",
+  "retrieved": "2026-12-13",
+  "tier": "free",
+  "daily_reset": "midnight America/Los_Angeles (13:30 IST)",
+  "tpm_counts": "input tokens (quota id GenerateContentInputTokensPerModelPerMinute-FreeTier)",
+  "safety": {
+    "rpm": 1.0,
+    "tpm": 0.9,
+    "rpd": 1.0
+  },
+  "models": {
+    "gemini-3.5-flash-lite": {
+      "rpm": 15,
+      "tpm": 250000,
+      "rpd": 500
+    },
+    "gemini-3.1-flash-lite": {
+      "rpm": 15,
+      "tpm": 250000,
+      "rpd": 500
+    },
+    "gemma-4-31b-it": {
+      "rpm": 30,
+      "tpm": 16000,
+      "rpd": 14400
+    },
+    "gemma-4-26b-a4b-it": {
+      "rpm": 30,
+      "tpm": 16000,
+      "rpd": 14400
+    },
+    "gemini-4-hydrogen": {
+      "rpm": 5,
+      "tpm": 250000,
+      "rpd": 20
+    },
+    "gemini-3.8-flash": {
+      "rpm": 5,
+      "tpm": 250000,
+      "rpd": 20
+    },
+    "gemini-3.6-flash": {
+      "rpm": 5,
+      "tpm": 250000,
+      "rpd": 20
+    },
+    "gemini-3-flash": {
+      "rpm": 5,
+      "tpm": 250000,
+      "rpd": 20
+    },
+    "gemini-2.5-flash-lite": {
+      "rpm": 10,
+      "tpm": 250000,
+      "rpd": 20
+    },
+    "gemini-4-carbon": {
+      "rpm": 0,
+      "tpm": 0,
+      "rpd": 0
+    },
+    "gemini-4-argon": {
+      "rpm": 0,
+      "tpm": 0,
+      "rpd": 0
+    },
+    "gemini-4-neon": {
+      "rpm": 0,
+      "tpm": 0,
+      "rpd": 0
+    },
+    "gemini-3.1-pro-preview": {
+      "rpm": 0,
+      "tpm": 0,
+      "rpd": 0
+    },
+    "nvidia/nemotron-3.5-lightning-30b-a3b": {
+      "rpm": 35,
+      "tpm": 2000000,
+      "rpd": 100000,
+      "assumed": true
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b": {
+      "rpm": 35,
+      "tpm": 2000000,
+      "rpd": 100000,
+      "assumed": true
+    },
+    "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+      "rpm": 12,
+      "tpm": 2000000,
+      "rpd": 100000,
+      "assumed": true
+    },
+    "mistralai/mistral-large-4-1t-a52b": {
+      "rpm": 35,
+      "tpm": 2000000,
+      "rpd": 100000,
+      "assumed": true
+    },
+    "moonshotai/kimi-k3.1-pro": {
+      "rpm": 35,
+      "tpm": 2000000,
+      "rpd": 100000,
+      "assumed": true
+    },
+    "stepfun-ai/step-5-preview": {
+      "rpm": 35,
+      "tpm": 2000000,
+      "rpd": 100000,
+      "assumed": true
+    },
+    "openai/gpt-oss-120b": {
+      "rpm": 30,
+      "tpm": 8000,
+      "rpd": 1000,
+      "tpd": 200000,
+      "assumed": true
+    },
+    "openai/gpt-oss-20b": {
+      "rpm": 30,
+      "tpm": 8000,
+      "rpd": 1000,
+      "tpd": 200000,
+      "assumed": true
+    },
+    "nvidia/nemotron-3.5-super-vl:free": {
+      "rpm": 20,
+      "tpm": 2000000,
+      "rpd": 50,
+      "pool": "openrouter_free"
+    },
+    "meta/muse-ember-1.1:free": {
+      "rpm": 20,
+      "tpm": 2000000,
+      "rpd": 50,
+      "pool": "openrouter_free"
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b:free": {
+      "rpm": 20,
+      "tpm": 2000000,
+      "rpd": 50,
+      "pool": "openrouter_free"
+    },
+    "google/gemma-4-31b-it:free": {
+      "rpm": 20,
+      "tpm": 2000000,
+      "rpd": 50,
+      "pool": "openrouter_free"
+    }
+  },
+  "used_before_tracking": {
+    "gemini-4-hydrogen": 7
+  },
+  "used_before_tracking_day": "2026-12-12",
+  "used_before_tracking_note": "Pacific day of the user's AI Studio reading (2026-12-13 IST morning). The limiter adds these to its own count for that day only.",
+  "nvidia": {
+    "source": "No rate-limit headers on any response (probe 2026-12-13) and no published numbers on docs.api.nvidia.com or build.nvidia.com model pages (read 2026-12-13; the docs list only 429 'Request rate limit exceeded' and 402 'Insufficient API credits'). Values below are a conservative pacing ASSUMPTION, not NVIDIA's limit; a 429 is handled from the response (retry/wait), a 402 pauses the run.",
+    "retrieved": "2026-12-13",
+    "observed": "2026-12-13 extraction run (8 workers, paced at 40 RPM): HTTP 429 'Request rate limit exceeded' began once about 36-40 requests (accepted plus in flight) fell within 60 s; consistent with a 40 RPM limit. Per model or per account: unknown. Pacing set to 35 RPM to avoid 429 churn."
+  },
+  "notes": {},
+  "nvidia_sustained_note": "2026-12-13: bursts of 35+ RPM pass, but sustained load is limited on a longer window: after ~830 Super calls in ~50 min (15-18 RPM, ~6K reasoning tokens each) the endpoint allowed ~1 call/min for 2 h. Super ceiling set to 12 RPM; the limiter halves a model's working RPM on each throttle 429 and recovers ~1 RPM/min.",
+  "pools": {
+    "openrouter_free": {
+      "rpd": 50,
+      "source": "GET https://openrouter.ai/api/v1/key free_model_daily_requests.limit = 50 (read 2026-12-13); https://openrouter.ai/docs/api/reference/limits: <10 credits purchased: 20 RPM, 50 req/day; >=10: 1000 req/day. Shared by every :free model of the key; resets at UTC midnight (the limiter counts Pacific days, so it is conservative only when the two days overlap; a per-day 429 from OpenRouter marks the model out regardless)."
+    }
+  },
+  "groq": {
+    "source": "https://console.groq.com/docs/rate-limits (read 2026-12-13): gpt-oss-120b / gpt-oss-20b RPM 30, RPD 1K, TPM 8K, TPD 200K; the page's plan label is ambiguous (free vs developer). Org-level limits. Not yet confirmed from x-ratelimit-* headers: the configured GROQ_API_KEY was rejected (401) on 2026-12-13.",
+    "retrieved": "2026-12-13"
+  },
+  "openrouter": {
+    "source": "key-info endpoint + limits docs (see pools.openrouter_free). Successful responses carry no X-RateLimit headers; 429s carry X-RateLimit-Limit/Remaining/Reset.",
+    "retrieved": "2026-12-13"
+  }
+}

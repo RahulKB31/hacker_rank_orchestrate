@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/config/settings.py
+# hypothesis_version: 6.173.2
+
+['"', '#', "'", '.config', '.env', '0', '=', 'ANTHROPIC_API_KEY', 'ANTHROPIC_AUTH_TOKEN', 'DATASET_DIR', 'LLM_CACHE', 'OPENAI_API_KEY', 'agent', 'anthropic', 'cache', 'claude-haiku-5-5', 'claude-opus-5-5', 'claude-sonnet-5-5', 'dataset', 'export ', 'extraction', 'false', 'gpt-5', 'judge', 'llm', 'no', 'off', 'on', 'openai', 'reports', 'runs', 'utf-8']

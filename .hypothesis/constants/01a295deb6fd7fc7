@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/core/facts.py
+# hypothesis_version: 6.173.2
+
+['<', '<=', 'USD', 'ad_variant_id', 'clicks', 'client', 'confirmed', 'cost_per_outcome', 'count', 'definition_conflict', 'impressions', 'interactions', 'limit', 'meets_limit', 'name', 'net_value', 'no_deliveries', 'no_unit_value', 'operator', 'outcome', 'partial_window', 'peer', 'pending', 'percent', 'primary', 'qualifying_outcomes', 'scope', 'scope_id', 'secondary', 'source_precedence', 'spend_usd', 'status', 'unavailable', 'unit', 'value', 'video_starts']

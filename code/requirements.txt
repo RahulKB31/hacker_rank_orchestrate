@@ -1,0 +1,29 @@
+# Pinned for Phase 3 (deterministic core), installed in .venv on 2026-12-13.
+# Keep in sync with docs/TECHNOLOGY_COMPARISON.md.
+pydantic==2.14.4
+pydantic-settings==2.16.4
+pandas==3.1.2
+numpy==2.5.5             # pulled in by pandas/scipy; pinned for reproducibility
+scipy==1.18.1
+pytest==9.2.0
+hypothesis==6.173.2
+
+# Not yet installed (commented out so `pip install -r` installs only the pinned set above).
+# Each is pinned in the phase that first needs it.
+# Phase 4 (API, model adapter): installed in .venv on 2026-12-13.
+anthropic==2.20.0        # models/client.py (agent: claude-sonnet-5-5, extraction: claude-haiku-5-5)
+fastapi==0.168.0         # api/app.py
+uvicorn==0.56.0          # serve api/app.py
+httpx==0.29.0            # fastapi TestClient (runner/batch.py goes through the API in-process)
+# tenacity: not needed (the anthropic SDK retries; models/client.py adds a bounded retry)
+google-genai==3.9.0      # models/gemini.py: Gemini provider (kept; cross-family Phase 7 judge)
+openai==3.68.0           # models/openai_api.py: routed provider for testing (agent, extraction, media)
+# Phase 5 (multimodal)
+# pillow>=10.3
+# opencv-python-headless>=4.10
+# imagehash>=4.3
+# pytesseract>=0.3.10
+# faster-whisper>=1.0
+# Phase 8 (UI)
+# streamlit>=1.36          # fallback UI; React app has its own package.json
+# plotly>=5.22

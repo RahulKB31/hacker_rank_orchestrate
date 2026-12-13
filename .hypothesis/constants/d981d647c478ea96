@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/core/snapshot.py
+# hypothesis_version: 6.173.2
+
+['ab_test', 'ad_limit', 'delivery', 'delivery_id', 'event', 'metric', 'outcome', 'outcome_report', 'peer', 'secondary_report', 'settles_on', 'video_segment']

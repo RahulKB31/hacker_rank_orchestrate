@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/runner/package_check.py
+# hypothesis_version: 6.173.2
+
+[b'AIza[0-9A-Za-z_\\-]{35}', b'[A-Z_]*API_KEY\\s*[=:]\\s*[\'\\"]?[0-9A-Za-z_\\-]{16,}', b'\\bgsk_[0-9A-Za-z]{20,}', b'\\bsk-(?:proj-)?[0-9A-Za-z_\\-]{20,}', b'\\bsk-or-(?:v1-)?[0-9A-Za-z_\\-]{20,}', b'nvapi-[0-9A-Za-z_\\-]{20,}', b'sk-ant-[0-9A-Za-z_\\-]{20,}', '#', '\'"', '.env', '.env.', '.env.example', '.zip', '=', 'KEY|TOKEN|SECRET', '\\s+#', '__main__', 'anthropic_key', 'assigned_api_key', 'code.zip', 'env file in archive', 'google_api_key', 'groq_key', 'nvidia_key', 'openai_key', 'openrouter_key', 'utf-8']

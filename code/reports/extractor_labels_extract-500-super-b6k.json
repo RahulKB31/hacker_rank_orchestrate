@@ -1,0 +1,674 @@
+[
+ {
+  "case_id": "case_52",
+  "kind": "creative_requirement",
+  "label": "equivalent",
+  "quote": "For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height",
+  "note": "Both cover ad_71/ad_167 in scope_191 with the 76% crop requirement and the other-store-address exclusion; extractor groups ads and uses media_excludes, fixture uses whole sentences."
+ },
+ {
+  "case_id": "case_61",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "Placement approval requires the shipped creative to use football-season first-app-session explainer.",
+  "note": "Fixture requires the explainer in media; extractor made it a copy_contains on the concept phrase, though an 'explainer' creative (and 'keep visible') is visual, not caption text."
+ },
+ {
+  "case_id": "case_64",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "Placement approval requires the shipped creative to use views-without-conversions creative and copy.",
+  "note": "Extractor restricted the rule to ad_132/ad_134 (no ads named in text, so others escape the rule) and kept only a copy check, dropping the 'creative' half; fixture keeps the whole phrase across all ads."
+ },
+ {
+  "case_id": "case_75",
+  "kind": "creative_requirement",
+  "label": "equivalent",
+  "quote": "Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.",
+  "note": "Same ads, scope, media_shows breakdown and cta_equals Learn More on both sides; only grouping and phrase trimming differ."
+ },
+ {
+  "case_id": "case_78",
+  "kind": "creative_requirement",
+  "label": "equivalent",
+  "quote": "The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh.",
+  "note": "Both require the white SKU display and the light upper/contrasting Swoosh for ad_218/ad_219 in scope_1104; extractor just split into two grouped constraints."
+ },
+ {
+  "case_id": "case_86",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation.",
+  "note": "Extractor's media checks match, but it added copy_contains 'approved package' from boilerplate package text that is not a copy requirement and would exclude both ads."
+ },
+ {
+  "case_id": "case_93",
+  "kind": "creative_requirement",
+  "label": "fixture_wrong",
+  "quote": "The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation.",
+  "note": "Fixture only encodes the negative sentence (as media_shows) and misses the required dark device hero; extractor captures both, though it dropped scope_1108 (minor, ads are scoped there anyway)."
+ },
+ {
+  "case_id": "case_101",
+  "kind": "creative_requirement",
+  "label": "fixture_wrong",
+  "quote": "The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement.",
+  "note": "Fixture captures only the product-identity sentence; extractor captures the single cocoa-topped cup plus both stated exclusions but omits the 'Da Hong Pao with Cap' identity, a smaller gap than fixture's three missed checks."
+ },
+ {
+  "case_id": "case_103",
+  "kind": "creative_requirement",
+  "label": "fixture_wrong",
+  "quote": "The reserved destination requires Request a demo.",
+  "note": "Both require provider/model artwork; extractor also adds the explicitly required Request a demo CTA, which the fixture missed."
+ },
+ {
+  "case_id": "case_126",
+  "kind": "creative_requirement",
+  "label": "equivalent",
+  "quote": "The awareness slot requires the original group-chat problem to be visible before introducing any build workflow.",
+  "note": "Same ads/scope and the same group-chat-problem media requirement; extractor trims the ordering qualifier, a wording difference."
+ },
+ {
+  "case_id": "case_127",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible.",
+  "note": "Extractor emitted no creative_requirement; fixture correctly gates ad_196/ad_197 on the unpriced 'Same phones' creative."
+ },
+ {
+  "case_id": "case_157",
+  "kind": "creative_requirement",
+  "label": "fixture_wrong",
+  "quote": "Placement approval requires the shipped creative to use first app order browsing wording and visual.",
+  "note": "Text requires wording and visual; extractor emits both copy_contains and media_shows while fixture emits only media_shows, though extractor's scope_1141 is not stated in the text and should be verified."
+ },
+ {
+  "case_id": "case_162",
+  "kind": "creative_requirement",
+  "label": "fixture_wrong",
+  "quote": "The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route.",
+  "note": "Fixture emitted nothing; extractor correctly requires CTA Learn More and caption asking how the trim fits a route for ad_75/ad_76."
+ },
+ {
+  "case_id": "case_171",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "Placement approval requires the shipped creative to use weekend retailer availability multipack video.",
+  "note": "A 'video' requirement is media; extractor used copy_contains (and added an unstated scope_1151), fixture correctly used media_shows."
+ },
+ {
+  "case_id": "case_188",
+  "kind": "creative_requirement",
+  "label": "fixture_wrong",
+  "quote": "Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render.",
+  "note": "Both require hand/dark-red case/camera cutout; extractor also encodes the stated multiple-colorways exclusion that the fixture omits."
+ },
+ {
+  "case_id": "case_192",
+  "kind": "creative_requirement",
+  "label": "equivalent",
+  "quote": "The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving.",
+  "note": "Same ads/scope; extractor splits the sentence into side-on view and blue clip visible media checks, same requirement."
+ },
+ {
+  "case_id": "case_216",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "The “Samsung presents” introduction must be visible in the served window.",
+  "note": "The intro must be visible in the served footage (media); extractor used copy_contains on the caption, fixture correctly used media_shows."
+ },
+ {
+  "case_id": "case_228",
+  "kind": "creative_requirement",
+  "label": "fixture_wrong",
+  "quote": "For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient.",
+  "note": "Fixture encoded only the 'insufficient' sentence as a media_shows check and missed the actual requirement; extractor requires the populated weekly shift schedule."
+ },
+ {
+  "case_id": "case_236",
+  "kind": "creative_requirement",
+  "label": "ambiguous",
+  "quote": "Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged.",
+  "note": "Extractor treats the order-ahead message as copy and the pickup-time choice as media; fixture treats the whole sentence as media; text does not say where the message lives."
+ },
+ {
+  "case_id": "case_237",
+  "kind": "creative_requirement",
+  "label": "fixture_wrong",
+  "quote": "During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking.",
+  "note": "Fixture emitted nothing; extractor correctly requires gift promise/search line and excludes a live performer opening for ad_21/ad_23."
+ },
+ {
+  "case_id": "case_241",
+  "kind": "creative_requirement",
+  "label": "equivalent",
+  "quote": "The visible cover must be the general edition, with no “for Financial Services” label.",
+  "note": "Same ads/scope; extractor splits into media_shows general edition and media_excludes the label, same requirement."
+ },
+ {
+  "case_id": "case_242",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "Placement approval requires the shipped creative to use early-access drop wording and visual.",
+  "note": "Text requires wording and visual; extractor keeps only a truncated copy_contains and drops the visual, while the fixture's media value still carries the full 'wording and visual' phrase."
+ },
+ {
+  "case_id": "case_246",
+  "kind": "creative_requirement",
+  "label": "equivalent",
+  "quote": "The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame.",
+  "note": "Identical coverage and requirement; extractor trims the sentence to the element phrase."
+ },
+ {
+  "case_id": "case_249",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "The played portion must fit the slot and show the order-ahead message.",
+  "note": "Extractor's candidate was rejected (non-verbatim span) so nothing was emitted; fixture gates ad_192/ad_193 on the played-portion requirement."
+ },
+ {
+  "case_id": "case_257",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "Placement approval requires the shipped creative to use Battle Royale first-session explainer.",
+  "note": "An explainer creative is visual; extractor used copy_contains on the concept phrase, fixture used media_shows."
+ },
+ {
+  "case_id": "case_267",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "Placement approval requires the shipped creative to use cost and capacity sizing guide message.",
+  "note": "Extractor restricted the rule to ad_47 (no ad named in text) and switched to copy_contains; fixture applies media check to all ads."
+ },
+ {
+  "case_id": "case_268",
+  "kind": "creative_requirement",
+  "label": "fixture_wrong",
+  "quote": "The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it.",
+  "note": "Fixture emitted nothing; extractor correctly requires the setup dialog with trigger fields and excludes notes-only footage."
+ },
+ {
+  "case_id": "case_276",
+  "kind": "creative_requirement",
+  "label": "ambiguous",
+  "quote": "Placement approval requires the shipped creative to use AI factory build and infrastructure guide message.",
+  "note": "A 'guide message' could be caption copy or on-creative messaging; extractor used two copy_contains fragments, fixture a media_shows of the whole phrase."
+ },
+ {
+  "case_id": "case_303",
+  "kind": "creative_requirement",
+  "label": "equivalent",
+  "quote": "Start on the card showing several case colors and keep a later dark-red in-hand frame.",
+  "note": "Same ads/scope, both require several-colors card and dark-red in-hand frame; extractor drops the order qualifier (wording only)."
+ },
+ {
+  "case_id": "case_304",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "Placement approval requires the shipped creative to use QuietComfort Coastal Collection headphones creative.",
+  "note": "A required 'creative' is visual; extractor reduced it to copy_contains on the product name, which any caption naming the product passes."
+ },
+ {
+  "case_id": "case_305",
+  "kind": "creative_requirement",
+  "label": "fixture_wrong",
+  "quote": "The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot.",
+  "note": "Fixture emitted nothing; extractor encodes the tilt-visual exclusion but misses the required headline/caption, so it is partly right and still gates more correctly than nothing."
+ },
+ {
+  "case_id": "case_326",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "Placement approval requires the shipped creative to use scheduled-post preview wording with checklist.",
+  "note": "Extractor's only candidate was rejected (value not verbatim) so nothing was emitted; fixture gates all ads on the scheduled-post preview with checklist."
+ },
+ {
+  "case_id": "case_376",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only.",
+  "note": "Extractor missed the checkout/payment-method requirement and invented copy_contains 'test-mode' from the destination sentence; fixture emitted nothing, but the extractor's wrong check can exclude ads that meet the real requirement."
+ },
+ {
+  "case_id": "case_379",
+  "kind": "creative_requirement",
+  "label": "fixture_wrong",
+  "quote": "The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance.",
+  "note": "Fixture emitted nothing; extractor correctly requires the presenter at an open laptop and excludes discussion-only framing."
+ },
+ {
+  "case_id": "case_391",
+  "kind": "creative_requirement",
+  "label": "equivalent",
+  "quote": "The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen.",
+  "note": "Same ads/scope and the same shared-meal-table media requirement."
+ },
+ {
+  "case_id": "case_394",
+  "kind": "creative_requirement",
+  "label": "equivalent",
+  "quote": "Publisher clearance now requires a visible working pickup-time selector.",
+  "note": "Same ads/scope and the same pickup-time selector requirement."
+ },
+ {
+  "case_id": "case_397",
+  "kind": "creative_requirement",
+  "label": "equivalent",
+  "quote": "The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient.",
+  "note": "Same ads/scope and the wrapper requirement; extractor's extra exclusion restates the stated 'insufficient' sentence and does not change who passes."
+ },
+ {
+  "case_id": "case_407",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "Placement approval requires the shipped creative to use Country Home play-focused creative.",
+  "note": "Extractor restricted to ad_51/ad_53 (not named) and reduced a visual 'play-focused creative' to copy_contains 'Country Home'; fixture applies a media check to all ads."
+ },
+ {
+  "case_id": "case_409",
+  "kind": "creative_requirement",
+  "label": "fixture_wrong",
+  "quote": "Demonstration inventory is available if the actual image shows the tilted dresser and open drawers.",
+  "note": "Fixture emitted nothing; extractor correctly requires the tilted dresser and open drawers for ad_212/ad_213."
+ },
+ {
+  "case_id": "case_426",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "Use the actual footage and the latest signed timeline.",
+  "note": "This is an instruction to the analyst, not a creative requirement; extractor invented media_shows 'actual footage' over two scopes, fixture correctly emitted nothing."
+ },
+ {
+  "case_id": "case_433",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "Keep the general PDF and current CTA.",
+  "note": "This is a hold-fixed instruction for the A/B design, not a funding gate; extractor invented a media_shows 'general PDF' rule on ad_24, fixture correctly emitted nothing."
+ },
+ {
+  "case_id": "case_435",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute.",
+  "note": "Extractor invented copy_contains 'asset, caption, and CTA' from boilerplate and missed the solo kitchen-counter requirement; fixture emitted nothing, and the extractor's bogus check would wrongly exclude ads."
+ },
+ {
+  "case_id": "case_451",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "Placement approval requires the shipped creative to use Cozy Cottage unboxing or gift-focused copy.",
+  "note": "Extractor kept only copy_contains 'Cozy Cottage', dropping the 'unboxing or gift-focused' qualifier that separates ads, and added an unstated scope_1294; fixture keeps the full phrase."
+ },
+ {
+  "case_id": "case_452",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "Placement approval requires the shipped creative to use Parbhani participating parlour wording and storefront creative.",
+  "note": "Extractor restricted to ad_72 (not named) and kept only the wording half as copy, dropping the storefront creative; fixture keeps the full phrase over all ads."
+ },
+ {
+  "case_id": "case_454",
+  "kind": "creative_requirement",
+  "label": "fixture_wrong",
+  "quote": "The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy.",
+  "note": "Fixture encoded only the secondary 'match the visible finish' sentence; extractor captures the actual requirement, light silver device hero."
+ },
+ {
+  "case_id": "case_456",
+  "kind": "creative_requirement",
+  "label": "fixture_wrong",
+  "quote": "Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share.",
+  "note": "Fixture emitted nothing; extractor correctly gates ad_194/ad_195 on a visible Quick Share screen."
+ },
+ {
+  "case_id": "case_457",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged.",
+  "note": "Extractor emitted nothing (only a rejected CTA candidate); fixture gates ad_71/ad_167 on the 76% crop and address exclusion."
+ },
+ {
+  "case_id": "case_513",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement.",
+  "note": "Extractor emitted nothing; fixture correctly gates ad_101/ad_102 on the two-matcha card and oolong exclusion."
+ },
+ {
+  "case_id": "case_516",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "Placement approval requires the shipped creative to use AirPods Max 2 creative.",
+  "note": "A required 'creative' is visual; extractor reduced it to copy_contains on the product name."
+ },
+ {
+  "case_id": "case_536",
+  "kind": "creative_requirement",
+  "label": "fixture_wrong",
+  "quote": "The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot.",
+  "note": "Fixture emitted nothing; extractor correctly requires the purple title card and excludes a checkout capture."
+ },
+ {
+  "case_id": "case_572",
+  "kind": "creative_requirement",
+  "label": "fixture_wrong",
+  "quote": "Placement approval requires the shipped creative to use first sandbox publish walkthrough copy.",
+  "note": "The requirement is explicitly copy; extractor's copy_contains is the right check kind, fixture used media_shows for the same value."
+ },
+ {
+  "case_id": "case_579",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork.",
+  "note": "Extractor's candidate was rejected (non-verbatim span) so nothing was emitted; fixture gates ad_210/ad_211 on the financial-services cover."
+ },
+ {
+  "case_id": "case_595",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "Placement approval requires the shipped creative to use Panchvati, Nashik parlour wording and storefront creative.",
+  "note": "Extractor kept only copy_contains 'Panchvati, Nashik', dropping the storefront creative, and added an unstated scope_1355; fixture keeps the full phrase."
+ },
+ {
+  "case_id": "case_598",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "DailyObjects wants buyers to check their phone model before picking a colour.",
+  "note": "This is an A/B test hypothesis, not a funding requirement; extractor invented copy_contains 'phone model' across two scopes, fixture correctly emitted nothing."
+ },
+ {
+  "case_id": "case_599",
+  "kind": "creative_requirement",
+  "label": "ambiguous",
+  "quote": "Placement approval requires the shipped creative to use calendar-first text proof with no checklist.",
+  "note": "'Text proof' and 'checklist' could be caption copy or on-image elements; extractor used copy_contains/copy_excludes, fixture a single media_shows of the phrase."
+ },
+ {
+  "case_id": "case_610",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds still.",
+  "note": "Extractor restricted the rule to five unnamed ads (others escape it) and dropped 'still'; fixture applies the media check to all ads."
+ },
+ {
+  "case_id": "case_612",
+  "kind": "creative_requirement",
+  "label": "fixture_wrong",
+  "quote": "The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen.",
+  "note": "Fixture emitted nothing; extractor correctly requires both on-screen elements for ad_196/ad_197."
+ },
+ {
+  "case_id": "case_614",
+  "kind": "creative_requirement",
+  "label": "equivalent",
+  "quote": "Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.",
+  "note": "Same ads/scope and the same two visible elements; extractor's added exclusion restates a stated sentence and does not change outcomes materially."
+ },
+ {
+  "case_id": "case_625",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself.",
+  "note": "Extractor emitted nothing; fixture gates ad_75/ad_76 on the E-Tech trim in the artwork (though it folds the Book Now CTA into the media sentence)."
+ },
+ {
+  "case_id": "case_627",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "The output-verification slot requires the generated draft with its Highlights section visible.",
+  "note": "Extractor's candidates were rejected (non-verbatim spans, invented CTA) so nothing was emitted; fixture gates ad_202/ad_203 correctly."
+ },
+ {
+  "case_id": "case_638",
+  "kind": "creative_requirement",
+  "label": "model_wrong",
+  "quote": "A rollout ad can use confirmed Panchvati copy with a creative that shows the correct location or displays no other store address.",
+  "note": "Extractor used copy_excludes for an artwork address condition (should be media), missed the Panchvati copy requirement and added an unstated scope; fixture emitted nothing, also missing it, but the extractor's check gates nothing correctly either."
+ },
+ {
+  "case_id": "case_36",
+  "kind": "whole_block",
+  "label": "model_wrong",
+  "quote": "We can run one more $125 block for Target.",
+  "note": "Extractor turned budget wording into an at-most-one indivisible block; no indivisible/at-most-one rule is stated in text or limit records and 'Which product should lead?' asks for ranking, so fixture's empty set is right."
+ },
+ {
+  "case_id": "case_50",
+  "kind": "min_outcomes",
+  "label": "model_wrong",
+  "quote": "Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day.",
+  "note": "Extractor read the test-arm recipient booking count as a 15-outcome funding minimum; no minimum confirmed-outcome rule is stated, fixture correctly has none."
+ },
+ {
+  "case_id": "case_70",
+  "kind": "min_outcomes",
+  "label": "model_wrong",
+  "quote": "Require at least 8 confirmed outcomes before funding an unproven option.",
+  "note": "Fixture encodes the explicit n=8 minimum; extractor missed it entirely."
+ },
+ {
+  "case_id": "case_78",
+  "kind": "min_outcomes",
+  "label": "model_wrong",
+  "quote": "Count one paid and fulfilled eligible Air Monarch IV order once it is retained after the returns window.",
+  "note": "Extractor turned the outcome-counting definition ('count one ... order') into min_outcomes n=1; no minimum is stated, fixture correct."
+ },
+ {
+  "case_id": "case_82",
+  "kind": "min_outcomes",
+  "label": "model_wrong",
+  "quote": "Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+  "note": "Extractor read the per-developer crediting definition as min_outcomes n=1; no funding minimum is stated."
+ },
+ {
+  "case_id": "case_88",
+  "kind": "min_outcomes",
+  "label": "model_wrong",
+  "quote": "Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day.",
+  "note": "Extractor (with no span) turned the test-arm recipient requirement into a 15-outcome funding minimum; fixture correctly has none."
+ },
+ {
+  "case_id": "case_93",
+  "kind": "min_outcomes",
+  "label": "model_wrong",
+  "quote": "Count one verified trade-in estimate for an eligible model and condition according to the request.",
+  "note": "Extractor read the counting definition as min_outcomes n=1; no minimum is stated."
+ },
+ {
+  "case_id": "case_127",
+  "kind": "min_outcomes",
+  "label": "model_wrong",
+  "quote": "Credit one household after four eligible lines are active and the required transfers finish within seven days of the ad click.",
+  "note": "Extractor took 'four eligible lines' (part of what one outcome is) as a 4-outcome funding minimum; no minimum is stated."
+ },
+ {
+  "case_id": "case_140",
+  "kind": "min_outcomes",
+  "label": "model_wrong",
+  "quote": "Count one first published project per builder after its URL and prescribed workflow are verified.",
+  "note": "Extractor read the counting definition as min_outcomes n=1; no minimum is stated."
+ },
+ {
+  "case_id": "case_158",
+  "kind": "whole_block",
+  "label": "model_wrong",
+  "quote": "We can run one more $155 block for Bose.",
+  "note": "Extractor invented an indivisible block and listed only ad_123 (excluding ad_124, which has the higher $25 value), which would force money to the worse ad; no block rule is stated, fixture correct."
+ },
+ {
+  "case_id": "case_161",
+  "kind": "min_outcomes",
+  "label": "model_wrong",
+  "quote": "Count one kept eligible Air Monarch IV order after the return window.",
+  "note": "Extractor read the counting definition as min_outcomes n=1; no minimum is stated."
+ },
+ {
+  "case_id": "case_164",
+  "kind": "reference_evidence",
+  "label": "model_wrong",
+  "quote": "A dashboard export marked operational can help explain demand.",
+  "note": "Extractor invented a reference source (delivery_923) from a sentence that names no delivery; request names no reference extract, fixture correct."
+ },
+ {
+  "case_id": "case_164",
+  "kind": "source_precedence",
+  "label": "model_wrong",
+  "quote": "For each delivery, the latest signed seven-day reconciliation available at the cutoff replaces earlier signed snapshots. A dashboard export marked operational can help explain demand.",
+  "note": "Fixture prefers 'signed seven-day reconciliation' over 'dashboard export'; extractor's candidate used the phrase 'latest signed seven-day reconciliation', which matches no report's measurement definition, so it was rejected and the rule was lost."
+ },
+ {
+  "case_id": "case_208",
+  "kind": "min_outcomes",
+  "label": "model_wrong",
+  "quote": "Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+  "note": "Extractor read the crediting definition as min_outcomes n=1; no minimum is stated."
+ },
+ {
+  "case_id": "case_246",
+  "kind": "min_outcomes",
+  "label": "model_wrong",
+  "quote": "Count one first submitted review of the assigned agent change after it passes the starter tests.",
+  "note": "Extractor read the counting definition as min_outcomes n=1; no minimum is stated."
+ },
+ {
+  "case_id": "case_274",
+  "kind": "reference_evidence",
+  "label": "model_wrong",
+  "quote": "Use delivery_2132 as the reference extract for this review.",
+  "note": "Fixture names delivery_2132 as the reference; extractor missed this explicit reference (no money effect, but a stated rule was dropped)."
+ },
+ {
+  "case_id": "case_291",
+  "kind": "value_terms",
+  "label": "equivalent",
+  "quote": "Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution.",
+  "note": "Same per-ad values and incentive flag; the extractor also carries the cited limit record's own effective date (on or before the cutoff), which the verifier now grounds in that record. No money difference."
+ },
+ {
+  "case_id": "case_293",
+  "kind": "projected_options",
+  "label": "model_wrong",
+  "quote": "The signed media plan offers three fixed booking options. Seattle video: spend $60 on ad_13 in Seattle for 12 qualifying orders from 20 installs with 3 expected uninstalls.",
+  "note": "Fixture encodes the three fixed options; extractor's candidate was rejected because its span did not contain the option labels (span too short), so the options were lost."
+ },
+ {
+  "case_id": "case_323",
+  "kind": "source_precedence",
+  "label": "equivalent",
+  "quote": "For each delivery, the latest signed seven-day reconciliation available at the cutoff replaces earlier signed snapshots.",
+  "note": "Both prefer 'signed seven-day reconciliation'; the extractor only omits over='dashboard export', which is used only as a fallback when no report matches the preferred phrase, so report selection is the same."
+ },
+ {
+  "case_id": "case_332",
+  "kind": "shared_cap",
+  "label": "model_wrong",
+  "quote": "The shared cap published and effective on 2026-08-18 is $105.",
+  "note": "Fixture caps ad_46+ad_47 at the current $105 (2026-08-18); extractor's candidate was rejected because its span did not include the $105 sentence, so the cap was lost."
+ },
+ {
+  "case_id": "case_382",
+  "kind": "quality_floor",
+  "label": "fixture_wrong",
+  "quote": "Require zero live-mode misroutes in the separate live-mode routing review. The first-attempt floor and the zero-misroute requirement apply separately.",
+  "note": "Extractor adds a separate live_mode_misrouting_rate <= 0% floor, which the text states and which matches a real secondary metric; the fixture regex only captures the 'at least N%' floor and misses it."
+ },
+ {
+  "case_id": "case_416",
+  "kind": "shared_cap",
+  "label": "model_wrong",
+  "quote": "The shared cap published and effective on 2026-10-20 is $125.",
+  "note": "Fixture caps ad_107+ad_108 at the current $125; extractor's candidate was rejected because its span did not include the $125 sentence, so the cap was lost."
+ },
+ {
+  "case_id": "case_429",
+  "kind": "quality_floor",
+  "label": "fixture_wrong",
+  "quote": "Require zero live-mode misroutes in the separate live-mode routing review. The first-attempt floor and the zero-misroute requirement apply separately.",
+  "note": "Extractor adds the stated separate live_mode_misrouting_rate <= 0% floor; fixture misses it because its regex only matches the 'at least N%' floor."
+ },
+ {
+  "case_id": "case_442",
+  "kind": "projected_options",
+  "label": "equivalent",
+  "quote": "The bundle overlaps both standalone buys.",
+  "note": "Same options, legs, counts and 12% per-leg limit; the only difference is the order of each overlap pair, which has no effect on money."
+ },
+ {
+  "case_id": "case_470",
+  "kind": "value_terms",
+  "label": "equivalent",
+  "quote": "Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution.",
+  "note": "Same per-ad values and incentive flag; the extractor also carries the cited limit record's own effective date (on or before the cutoff), which the verifier now grounds in that record. No money difference."
+ },
+ {
+  "case_id": "case_500",
+  "kind": "shared_cap",
+  "label": "model_wrong",
+  "quote": "The shared cap published and effective on 2026-11-10 is $130.",
+  "note": "Fixture uses the current $130 cap (2026-11-10); extractor chose the old $138 cap (2026-11-04), and its span was also rejected as not verbatim."
+ },
+ {
+  "case_id": "case_515",
+  "kind": "shared_cap",
+  "label": "model_wrong",
+  "quote": "The shared cap published and effective on 2026-05-18 is $150.",
+  "note": "Fixture caps ad_72+ad_71 at the current $150; extractor's candidate was rejected because its span did not include the $150 sentence."
+ },
+ {
+  "case_id": "case_518",
+  "kind": "value_terms",
+  "label": "equivalent",
+  "quote": "Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution.",
+  "note": "Same per-ad values and incentive flag; the extractor also carries the cited limit record's own effective date (on or before the cutoff), which the verifier now grounds in that record. No money difference."
+ },
+ {
+  "case_id": "case_532",
+  "kind": "whole_block",
+  "label": "model_wrong",
+  "quote": "We can run one more $125 block for Target.",
+  "note": "Extractor invented an at-most-one indivisible block from budget wording; no indivisibility rule is stated and the request asks which product should 'lead'."
+ },
+ {
+  "case_id": "case_532",
+  "kind": "value_terms",
+  "label": "model_wrong",
+  "quote": "The signed contribution terms published and effective on 2026-12-15 are $18 per qualifying unit for ad_09 and $25 for ad_11.",
+  "note": "Fixture encodes $18/$25 effective 2026-12-15 as stated; extractor's candidate was rejected because the date was not in its span/evidence (wrong span or date), so the values were lost."
+ },
+ {
+  "case_id": "case_565",
+  "kind": "min_outcomes",
+  "label": "model_wrong",
+  "quote": "Count one first sandbox campaign that passes publication verification per eligible marketer.",
+  "note": "Extractor read the counting definition as min_outcomes n=1; no minimum is stated."
+ },
+ {
+  "case_id": "case_569",
+  "kind": "whole_block",
+  "label": "model_wrong",
+  "quote": "We can run one more $125 block for Barnes & Noble.",
+  "note": "Extractor invented an at-most-one indivisible block from budget wording; no indivisibility rule appears in the text or limit records."
+ },
+ {
+  "case_id": "case_571",
+  "kind": "conditional_test",
+  "label": "model_wrong",
+  "quote": "Account note: Recommend a follow-up creative test for ad_21 only if the current cohort has a settled count of zero.",
+  "note": "Fixture encodes the settled-zero conditional test for ad_21; extractor missed the explicit account note."
+ },
+ {
+  "case_id": "case_573",
+  "kind": "min_outcomes",
+  "label": "model_wrong",
+  "quote": "Count one first published project per builder after its URL and prescribed workflow are verified.",
+  "note": "Extractor read the counting definition as min_outcomes n=1; no minimum is stated."
+ },
+ {
+  "case_id": "case_588",
+  "kind": "min_outcomes",
+  "label": "model_wrong",
+  "quote": "Count one paid and fulfilled eligible Air Monarch IV order once it is retained after the returns window.",
+  "note": "Extractor read the counting definition as min_outcomes n=1; no minimum is stated."
+ }
+]

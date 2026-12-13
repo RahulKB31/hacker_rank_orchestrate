@@ -1,0 +1,4 @@
+# file: /home/rahul/hacker_rank/hackerrank-orchestrate-december26/code/models/ratelimit.py
+# hypothesis_version: 6.173.2
+
+[0.05, 1.0, 20.0, 60.0, 65.0, 402, 429, 86400, '@type', 'America/Los_Angeles', 'PerDay', 'QuotaFailure', 'RetryInfo', 'UTC', 'code', 'config', 'day', 'details', 'error', 'exhausted', 'input_tokens', 'insufficient_quota', 'left', 'max_tokens', 'minutes', 'models', 'next_reset_utc', 'per_day', 'quotaId', 'quota_ids', 'quota_state.json', 'quotas.json', 'requests', 'retryDelay', 'retry_s', 'rpd', 'rpm', 's', 'safety', 'status_code', 'tpm', 'type', 'used', 'used_before_tracking', 'utf-8', 'violations']
